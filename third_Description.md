@@ -54,7 +54,7 @@ width: 100px % 3px; // 1px
 
 $width: 100px;
 .hoge {
-    width: ($width / 10px); // 変数で演算も可能
+    width: ($width / 10); // 変数で演算も可能
 }
 ```
   
